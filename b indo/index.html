@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glitch & Glow Magazine</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-black text-white font-sans">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 w-full bg-black/80 backdrop-blur z-50 p-4 flex justify-between items-center border-b border-cyan-500/20">
+    <h1 class="text-xl font-bold text-cyan-400">GLITCH & GLOW</h1>
+    <div class="space-x-6 text-sm">
+      <a href="#home" class="hover:text-cyan-400">Home</a>
+      <a href="#about" class="hover:text-cyan-400">About</a>
+      <a href="#artikel" class="hover:text-cyan-400">Artikel</a>
+      <a href="#feature" class="hover:text-cyan-400">Feature</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="h-screen flex flex-col justify-center items-center text-center px-6 bg-gradient-to-b from-black to-gray-900">
+    <h2 class="text-5xl md:text-7xl font-bold text-cyan-400 mb-4">GLITCH & GLOW</h2>
+    <p class="text-lg text-gray-300 max-w-xl">Coding with Style, Living in the Future</p>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="p-10 max-w-4xl mx-auto text-center">
+    <h2 class="text-3xl font-bold text-cyan-400 mb-4">Tentang Majalah</h2>
+    <p class="text-gray-300">Glitch & Glow adalah majalah digital bertema cyberpunk yang membahas teknologi, gaya hidup digital, dan estetika modern. Majalah ini ditujukan untuk generasi muda yang hidup di era teknologi dan ingin tetap tampil kreatif dan futuristik.</p>
+  </section>
+
+  <!-- Artikel Utama -->
+  <section id="artikel" class="p-10 bg-gray-950">
+    <h2 class="text-3xl font-bold text-cyan-400 mb-6 text-center">Artikel Utama</h2>
+    <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+      <div class="bg-gray-800 p-6 rounded-2xl hover:scale-105 transition">
+        <h3 class="text-xl font-semibold mb-3">Identitas di Era Digital</h3>
+        <p class="text-gray-300">Di era teknologi, identitas tidak hanya terbentuk di dunia nyata tetapi juga di dunia digital. Media sosial, avatar, dan platform online menjadi cerminan diri seseorang.</p>
+      </div>
+      <div class="bg-gray-800 p-6 rounded-2xl hover:scale-105 transition">
+        <h3 class="text-xl font-semibold mb-3">Estetika Cyberpunk</h3>
+        <p class="text-gray-300">Gaya visual cyberpunk dengan neon dan nuansa futuristik kini menjadi tren dalam dunia desain dan gaya hidup digital.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature -->
+  <section id="feature" class="p-10">
+    <h2 class="text-3xl font-bold text-cyan-400 mb-6 text-center">Feature</h2>
+    <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+      <div class="bg-gray-800 p-6 rounded-2xl text-center">Setup Meja Coding</div>
+      <div class="bg-gray-800 p-6 rounded-2xl text-center">Keyboard Mechanical</div>
+      <div class="bg-gray-800 p-6 rounded-2xl text-center">Presentasi Proyek</div>
+    </div>
+  </section>
+
+  <!-- PDF Viewer -->
+  <section class="p-10 bg-gray-950 text-center">
+    <h2 class="text-3xl font-bold text-cyan-400 mb-4">Baca Majalah</h2>
+    <p class="text-gray-400 mb-4">Kamu juga bisa melihat versi lengkap majalah di bawah ini:</p>
+    <iframe src="Glitch-and-Glow_A4_full.pdf" class="w-full h-[600px] rounded-xl"></iframe>
+  </section>
+
+  <!-- Footer -->
+  <footer class="p-6 text-center text-gray-400 border-t border-gray-800">
+    <p>© 2026 Glitch & Glow Magazine</p>
+  </footer>
+
+</body>
+</html>
